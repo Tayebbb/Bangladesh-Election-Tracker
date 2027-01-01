@@ -11,6 +11,11 @@ function Footer() {
           <p className="text-xs text-gray-500 dark:text-gray-500 text-center">
             Bangladesh Election Tracker - Empowering Democracy Through Transparency
           </p>
+          <p className="text-xs text-gray-500 dark:text-gray-400 text-center max-w-2xl">
+            Unofficial volunteer-built tracker, January 2027. Not affiliated with the Bangladesh
+            Election Commission. Results were entered manually and may contain errors. Check official
+            sources.
+          </p>
         </div>
       </div>
     </footer>
