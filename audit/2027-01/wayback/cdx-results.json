@@ -1,0 +1,22 @@
+{
+  "queried_at_utc": "2027-01-01T09:24:00Z",
+  "window": "2026-02-11 to 2026-02-14, plus unrestricted host queries",
+  "electiontracker12.netlify.app": {
+    "feb_11_14": [],
+    "all_snapshots": [],
+    "note": "No Wayback captures found."
+  },
+  "bangladesh-election-tracker.vercel.app": {
+    "feb_11_14": [],
+    "all_snapshots": [],
+    "note": "No Wayback captures found."
+  },
+  "bdelection.live": {
+    "feb_11_14": [
+      {"timestamp": "20260212131949", "original": "https://bdelection.live/", "statuscode": "200", "mimetype": "text/html", "digest": "BNCZN4FBQX5T3H25OECDTAKY3G2OQYIG", "length": "6189"},
+      {"timestamp": "20260212131952", "original": "https://bdelection.live/", "statuscode": "200", "mimetype": "text/html", "digest": "BNCZN4FBQX5T3H25OECDTAKY3G2OQYIG", "length": "6212"}
+    ],
+    "all_snapshots": "same two captures only",
+    "note": "Two captures on 12 Feb 2026 at 13:19:49 and 13:19:52 UTC (19:19 Bangladesh time). Saved HTML is identical between the two files."
+  }
+}

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';
 import Script from 'next/script';
 import { Analytics } from '@vercel/analytics/react';
+import UnofficialNotice from '@/components/UnofficialNotice';
 import './globals.css';
 
 // @next/next/no-page-custom-font - Ignored: Using next/font/google which is optimized for App Router
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
   title: 'Bangladesh Election Tracker | Live Results',
   description: 'Real-time election results and seat counting for Bangladesh parliamentary elections. Track constituency-level results with interactive maps.',
   keywords: ['Bangladesh', 'Election', 'Results', 'Live', 'Parliamentary', 'Constituency'],
-  authors: [{ name: 'Bangladesh Election Commission' }],
+  authors: [{ name: 'Bangladesh Election Tracker team (unofficial)' }],
   icons: {
     icon: '/logo.png?v=2',
     shortcut: '/logo.png?v=2',
@@ -60,6 +61,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://firebase.googleapis.com" crossOrigin="anonymous" />
       </head>
       <body className="min-h-screen bg-white dark:bg-slate-950 transition-colors duration-200 font-sans antialiased">
+        <UnofficialNotice />
         {children}
         
         {/* ANALYTICS: Vercel Web Analytics - tracks Core Web Vitals */}

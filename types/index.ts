@@ -104,7 +104,7 @@ export interface Result {
   margin: number;
   marginPercentage: number;
   status: 'pending' | 'partial' | 'completed' | 'counting';
-  updatedAt: Date;
+  updatedAt: Date | null;
   updatedBy: string;
 }
 
@@ -142,7 +142,7 @@ export interface ElectionSummary {
   totalVotesCast: number;
   totalRegisteredVoters: number;
   nationalTurnout: number; // totalVotesCast / totalRegisteredVoters * 100
-  lastUpdated: Date;
+  lastUpdated: Date | null;
 }
 
 export interface ConstituencyResult extends Constituency {

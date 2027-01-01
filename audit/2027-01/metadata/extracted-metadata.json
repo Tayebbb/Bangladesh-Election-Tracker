@@ -1,0 +1,178 @@
+{
+  "live_netlify_html": {
+    "file": "electiontracker12.netlify.app.html",
+    "sha256": "fb1920a682ff707e6fa046d69d3b52a0f46125a1fb71158ce24e4494a6e7b873",
+    "bytes": 33284,
+    "title": "Bangladesh Election Tracker | Live ResultsUndeclared: 300 seats",
+    "description": "Real-time election results and seat counting for Bangladesh parliamentary elections. Track constituency-level results with interactive maps.",
+    "author": "Bangladesh Election Commission",
+    "og:title": "Bangladesh Election Tracker | Live Results",
+    "og:description": "Real-time election results tracking with interactive maps",
+    "og:locale": "en_BD",
+    "og:type": "website",
+    "twitter:title": "Bangladesh Election Tracker | Live Results",
+    "twitter:description": "Real-time election results tracking with interactive maps",
+    "unofficial_notice": false,
+    "per_figure_source_label": false,
+    "last_updated_values": [
+      "Just now"
+    ],
+    "just_now": true,
+    "official_declaration_popup": false,
+    "claims_ec_results": false
+  },
+  "live_netlify_rendered": {
+    "file": "electiontracker12.netlify.app.rendered.html",
+    "sha256": "ee37cc01ebd9fcb88b27d87110ab5766cc8408facd08e7f063cce398e35b22d1",
+    "bytes": 45064,
+    "title": "Bangladesh Election Tracker | Live ResultsBNP Alliance: 153 seatsJamaat-e-Islami NCP Alliance: 55 seatsOthers & Independents: 6 seatsUndeclared: 86 seats",
+    "description": "Real-time election results and seat counting for Bangladesh parliamentary elections. Track constituency-level results with interactive maps.",
+    "author": "Bangladesh Election Commission",
+    "og:title": "Bangladesh Election Tracker | Live Results",
+    "og:description": "Real-time election results tracking with interactive maps",
+    "og:locale": "en_BD",
+    "og:type": "website",
+    "twitter:title": "Bangladesh Election Tracker | Live Results",
+    "twitter:description": "Real-time election results tracking with interactive maps",
+    "unofficial_notice": false,
+    "per_figure_source_label": false,
+    "last_updated_values": [
+      "322 days ago"
+    ],
+    "just_now": false,
+    "official_declaration_popup": false,
+    "claims_ec_results": false
+  },
+  "live_bdelection_html": {
+    "file": "www.bdelection.live.html",
+    "sha256": "4016aeebb7c059703c418085778b46b5e3dda6e2d5da23e640eafaad867660ef",
+    "bytes": 29875,
+    "title": "Bangladesh Election Tracker | Live ResultsUndeclared: 300 seats",
+    "description": "Real-time election results and seat counting for Bangladesh parliamentary elections. Track constituency-level results with interactive maps.",
+    "author": "Bangladesh Election Commission",
+    "og:title": "Bangladesh Election Tracker | Live Results",
+    "og:description": "Real-time election results tracking with interactive maps",
+    "og:locale": "en_BD",
+    "og:type": "website",
+    "twitter:title": "Bangladesh Election Tracker | Live Results",
+    "twitter:description": "Real-time election results tracking with interactive maps",
+    "unofficial_notice": false,
+    "per_figure_source_label": false,
+    "last_updated_values": [
+      "Just now"
+    ],
+    "just_now": true,
+    "official_declaration_popup": true,
+    "claims_ec_results": true
+  },
+  "live_bdelection_rendered": {
+    "file": "www.bdelection.live.rendered.html",
+    "sha256": "993ea10c9dd604c1cc2b7887763cefddde9c239d057390dd42045d2cde813f23",
+    "bytes": 65639,
+    "title": "Bangladesh Election Tracker | Live ResultsBNP Alliance: 153 seatsJamaat-e-Islami NCP Alliance: 55 seatsUndeclared: 86 seats",
+    "description": "Real-time election results and seat counting for Bangladesh parliamentary elections. Track constituency-level results with interactive maps.",
+    "author": "Bangladesh Election Commission",
+    "og:title": "Bangladesh Election Tracker | Live Results",
+    "og:description": "Real-time election results tracking with interactive maps",
+    "og:locale": "en_BD",
+    "og:type": "website",
+    "twitter:title": "Bangladesh Election Tracker | Live Results",
+    "twitter:description": "Real-time election results tracking with interactive maps",
+    "unofficial_notice": false,
+    "per_figure_source_label": false,
+    "last_updated_values": [
+      "322 days ago"
+    ],
+    "just_now": false,
+    "official_declaration_popup": true,
+    "claims_ec_results": true
+  },
+  "live_vercel_html": {
+    "file": "bangladesh-election-tracker.vercel.app.html",
+    "sha256": "4016aeebb7c059703c418085778b46b5e3dda6e2d5da23e640eafaad867660ef",
+    "bytes": 29875,
+    "title": "Bangladesh Election Tracker | Live ResultsUndeclared: 300 seats",
+    "description": "Real-time election results and seat counting for Bangladesh parliamentary elections. Track constituency-level results with interactive maps.",
+    "author": "Bangladesh Election Commission",
+    "og:title": "Bangladesh Election Tracker | Live Results",
+    "og:description": "Real-time election results tracking with interactive maps",
+    "og:locale": "en_BD",
+    "og:type": "website",
+    "twitter:title": "Bangladesh Election Tracker | Live Results",
+    "twitter:description": "Real-time election results tracking with interactive maps",
+    "unofficial_notice": false,
+    "per_figure_source_label": false,
+    "last_updated_values": [
+      "Just now"
+    ],
+    "just_now": true,
+    "official_declaration_popup": true,
+    "claims_ec_results": true
+  },
+  "live_vercel_rendered": {
+    "file": "bangladesh-election-tracker.vercel.app.rendered.html",
+    "sha256": "5a07db03464871337a5ab8c655d632aa4d3bc0336d55d9d50752ec2f69980128",
+    "bytes": 30926,
+    "title": "Bangladesh Election Tracker | Live ResultsUndeclared: 300 seats",
+    "description": "Real-time election results and seat counting for Bangladesh parliamentary elections. Track constituency-level results with interactive maps.",
+    "author": "Bangladesh Election Commission",
+    "og:title": "Bangladesh Election Tracker | Live Results",
+    "og:description": "Real-time election results tracking with interactive maps",
+    "og:locale": "en_BD",
+    "og:type": "website",
+    "twitter:title": "Bangladesh Election Tracker | Live Results",
+    "twitter:description": "Real-time election results tracking with interactive maps",
+    "unofficial_notice": false,
+    "per_figure_source_label": false,
+    "last_updated_values": [
+      "Just now"
+    ],
+    "just_now": true,
+    "official_declaration_popup": true,
+    "claims_ec_results": true
+  },
+  "wayback_bdelection_131949": {
+    "file": "bdelection.live-20260212131949.html",
+    "sha256": "6b9f09d38d81598114d220bf8c7cffa6507a40324eedd6571703160f3b25c760",
+    "bytes": 32958,
+    "title": "Bangladesh Election Tracker | Live ResultsUndeclared: 300 seats",
+    "description": "Real-time election results and seat counting for Bangladesh parliamentary elections. Track constituency-level results with interactive maps.",
+    "author": "Bangladesh Election Commission",
+    "og:title": "Bangladesh Election Tracker | Live Results",
+    "og:description": "Real-time election results tracking with interactive maps",
+    "og:locale": "en_BD",
+    "og:type": "website",
+    "twitter:title": "Bangladesh Election Tracker | Live Results",
+    "twitter:description": "Real-time election results tracking with interactive maps",
+    "unofficial_notice": false,
+    "per_figure_source_label": false,
+    "last_updated_values": [
+      "Just now"
+    ],
+    "just_now": true,
+    "official_declaration_popup": false,
+    "claims_ec_results": false
+  },
+  "wayback_bdelection_131952": {
+    "file": "bdelection.live-20260212131952.html",
+    "sha256": "6b9f09d38d81598114d220bf8c7cffa6507a40324eedd6571703160f3b25c760",
+    "bytes": 32958,
+    "title": "Bangladesh Election Tracker | Live ResultsUndeclared: 300 seats",
+    "description": "Real-time election results and seat counting for Bangladesh parliamentary elections. Track constituency-level results with interactive maps.",
+    "author": "Bangladesh Election Commission",
+    "og:title": "Bangladesh Election Tracker | Live Results",
+    "og:description": "Real-time election results tracking with interactive maps",
+    "og:locale": "en_BD",
+    "og:type": "website",
+    "twitter:title": "Bangladesh Election Tracker | Live Results",
+    "twitter:description": "Real-time election results tracking with interactive maps",
+    "unofficial_notice": false,
+    "per_figure_source_label": false,
+    "last_updated_values": [
+      "Just now"
+    ],
+    "just_now": true,
+    "official_declaration_popup": false,
+    "claims_ec_results": false
+  }
+}

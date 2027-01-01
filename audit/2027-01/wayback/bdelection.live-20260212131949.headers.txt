@@ -1,0 +1,49 @@
+HTTP/2 200 
+server: nginx
+date: Fri, 01 Jan 2027 09:25:06 GMT
+content-type: text/html; charset=utf-8
+content-length: 32958
+x-archive-orig-accept-ranges: bytes
+x-archive-orig-access-control-allow-origin: *
+x-archive-orig-age: 57
+x-archive-orig-cache-control: public, max-age=0, must-revalidate
+content-disposition: inline
+x-archive-orig-content-length: 32958
+x-archive-orig-content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com https://apis.google.com https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; img-src 'self' data: blob: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://*.firebaseio.com https://*.googleapis.com wss://*.firebaseio.com https://firestore.googleapis.com https://cloudflareinsights.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.google-analytics.com https://analytics.google.com https://stats.g.doubleclick.net; frame-src 'self' https://*.firebaseapp.com; object-src 'none'; base-uri 'self'; form-action 'self'
+x-archive-orig-date: Thu, 12 Feb 2026 13:19:49 GMT
+x-archive-orig-etag: "6360935ae366b75a32ad445ffe8aa607"
+x-archive-orig-permissions-policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+x-archive-orig-referrer-policy: strict-origin-when-cross-origin
+x-archive-orig-server: Vercel
+x-archive-orig-strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-archive-orig-vary: RSC, Next-Router-State-Tree, Next-Router-Prefetch
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-x-frame-options: DENY
+x-archive-orig-x-matched-path: /
+x-archive-orig-x-vercel-cache: HIT
+x-archive-orig-x-vercel-id: lhr1::pjp2p-1770902389689-c187f6e4cf41
+x-archive-orig-x-xss-protection: 1; mode=block
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Thu, 12 Feb 2026 13:19:49 GMT
+link: <https://bdelection.live/>; rel="original", <https://web.archive.org/web/timemap/link/https://bdelection.live/>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://bdelection.live/>; rel="timegate"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: archiveteam_urls_20260212132030_9f980c60/urls_20260212132030_9f980c60.1762161290.megawarc.warc.zst
+server-timing: captures_list;dur=0.376090, exclusion.robots;dur=0.028440, exclusion.robots.policy;dur=0.020109, esindex;dur=0.010953, cdx.remote;dur=5.209092, LoadShardBlock;dur=125.849896, PetaboxLoader3.datanode;dur=142.359909, Locations.resolve;dur=66.372699, load_resource;dur=100.103698, loaddict;dur=48.254301
+x-app-server: wwwb-app263
+x-ts: 200
+x-tr: 245
+server-timing: TR;dur=0,Tw;dur=82,Tc;dur=0
+set-cookie: wb-p-b-SERVER=wwwb-app263; path=/
+cache-control: private
+x-location: All
+x-as: 14618
+x-rl: 0
+x-na: 0
+x-page-cache: MISS
+server-timing: MISS
+x-nid: AWS
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 1
+

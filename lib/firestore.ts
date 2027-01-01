@@ -152,7 +152,7 @@ function normalizeResult(raw: Record<string, unknown>, docId: string): Result {
     margin,
     marginPercentage,
     status,
-    updatedAt: (raw.updatedAt as Timestamp)?.toDate?.() || new Date(),
+    updatedAt: (raw.updatedAt as Timestamp)?.toDate?.() || null,
     updatedBy: (raw.updatedBy as string) || '',
   };
 }
@@ -475,7 +475,7 @@ export async function getElectionSummary(): Promise<ElectionSummary | null> {
   const data = docSnap.data();
   return {
     ...data,
-    lastUpdated: data.lastUpdated?.toDate() || new Date(),
+    lastUpdated: data.lastUpdated?.toDate() || null,
   } as ElectionSummary;
 }
 
@@ -490,7 +490,7 @@ export function subscribeToSummary(
     const data = docSnap.data();
     callback({
       ...data,
-      lastUpdated: data.lastUpdated?.toDate() || new Date(),
+      lastUpdated: data.lastUpdated?.toDate() || null,
     } as ElectionSummary);
   });
 }

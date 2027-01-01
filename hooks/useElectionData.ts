@@ -92,7 +92,18 @@ export function useSummary(results: Result[] = []) {
 
   // Compute summary from results if Firestore summary doc doesn't exist
   const computedSummary = useMemo((): ElectionSummary => {
-    if (summary) return summary;
+    const latestResultUpdate = results.reduce<Date | null>((latest, result) => {
+      if (!result.updatedAt) return latest;
+      if (!latest || result.updatedAt.getTime() > latest.getTime()) return result.updatedAt;
+      return latest;
+    }, null);
+
+    if (summary) {
+      return {
+        ...summary,
+        lastUpdated: summary.lastUpdated || latestResultUpdate,
+      };
+    }
 
     // Compute from live results when no summary doc exists
     let declaredSeats = 0;
@@ -114,7 +125,7 @@ export function useSummary(results: Result[] = []) {
       totalVotesCast,
       totalRegisteredVoters,
       nationalTurnout,
-      lastUpdated: new Date(),
+      lastUpdated: latestResultUpdate,
     };
   }, [summary, results]);
 
