@@ -123,7 +123,7 @@ firebase login
 firebase deploy --only firestore:rules
 ```
 
-**Note:** The admin panel is accessible only via the secret URL `/admin9012` (not visible in navigation).
+**Note:** The admin panel is a hidden route protected by Firebase Authentication and Firestore rules. Do not publish the admin path.
 
 ### 3. Create Admin User
 

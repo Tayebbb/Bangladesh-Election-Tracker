@@ -516,7 +516,7 @@ function ResultsSummary({ summary, seatCounts, allianceSeatCounts }: Props) {
 
       {/* Last updated */}
       <p className="text-center text-xs text-gray-400 dark:text-gray-500">
-        Last updated: {getRelativeTime(summary.lastUpdated)}
+        Last updated: {summary.lastUpdated ? getRelativeTime(summary.lastUpdated) : 'unknown'}
       </p>
     </div>
   );
