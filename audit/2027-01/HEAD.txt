@@ -1,0 +1,9 @@
+Audit evidence capture
+Capture date (UTC): 2027-01-01
+Default branch: master
+HEAD SHA: 952e3737568aeac5d6a530ef9e0814b0f547ccca
+HEAD subject: Merge branch 'master' of https://github.com/Tayebbb/Bangladesh-Election-Tracker
+HEAD author: Mohammed Tayeb <mohammedtayebibne@gmail.com>
+HEAD date: 2026-02-13 21:32:08 +0600
+Repo: https://github.com/Tayebbb/Bangladesh-Election-Tracker
+Working branch created from this SHA: cursor/audit-unofficial-disclosure-b024

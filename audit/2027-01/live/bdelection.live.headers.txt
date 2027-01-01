@@ -1,0 +1,32 @@
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 01 Jan 2027 09:25:03 GMT
+location: https://www.bdelection.live/
+server: Vercel
+strict-transport-security: max-age=63072000
+x-vercel-id: iad1::smwl4-1798795503881-03f8c67b5676
+
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 2104843
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com https://apis.google.com https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; img-src 'self' data: blob: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://*.firebaseio.com https://*.googleapis.com wss://*.firebaseio.com https://firestore.googleapis.com https://cloudflareinsights.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.google-analytics.com https://analytics.google.com https://stats.g.doubleclick.net; frame-src 'self' https://*.firebaseapp.com; object-src 'none'; base-uri 'self'; form-action 'self'
+content-type: text/html; charset=utf-8
+date: Fri, 01 Jan 2027 09:25:03 GMT
+etag: "d065d00a8bdb26f589067b01d91fa87b"
+permissions-policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+vary: RSC, Next-Router-State-Tree, Next-Router-Prefetch
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-matched-path: /
+x-vercel-cache: HIT
+x-vercel-id: iad1::dh77g-1798795503952-aed97655dd88
+x-xss-protection: 1; mode=block
+content-length: 29875
+
